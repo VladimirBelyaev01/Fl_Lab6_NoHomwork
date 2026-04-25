@@ -22,5 +22,5 @@ flutter:
   uses-material-design: true
   assets: 
     - assets/images/cherry.png
-    - assets/images/limon.png
+    - assets/images/lemon.png
     - assets/images/seven.png
