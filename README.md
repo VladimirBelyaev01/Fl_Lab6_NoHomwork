@@ -1,17 +1,69 @@
-# slot_machine
+# Лабораторная работа №6: Слот-машина на Flutter
 
-A new Flutter project.
+## Выполнил(а):
+**Фамилия:** Беляев , Селиванов 
+**Имя:** Владимир , Павел 
+**Группа:** ИСП-233  
+**Дата сдачи:** 24 мая 2026 г.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Что изучил(а) в ходе работы:
 
-A few resources to get you started if this is your first Flutter project:
+1. **Анимации в Flutter** – использовал AnimatedOpacity для плавного затенения барабанов во время вращения и AnimatedSwitcher для смены текстового сообщения с анимацией.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+2. **Асинхронное программирование** – реализовал поочередное вращение трёх барабанов с разной задержкой с помощью Future.delayed и async/await.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+3. **Работа с изображениями** – подключил локальные ассеты (cherry.png, lemon.png, seven.png) и динамически менял их в зависимости от результата вращения.
+
+4. **Управление состоянием (StatefulWidget)** – использовал setState для обновления счётчика монет, изображений барабанов и сообщений в реальном времени.
+
+5. **Логика игры** – реализовал проверку выигрышных комбинаций, расчёт призов (3 монеты за любые три одинаковых, 10 монет за три семёрки) и штраф за проигрыш (-1 монета).
+
+---
+
+## Скриншот финального приложения
+
+![Скриншот слот-машины](img/step4_BelSel.png)
+
+*Пример внешнего вида приложения:*
+- Три барабана с изображениями вишни, лимона и семёрки
+- Счётчик монет вверху
+- Кнопка "КРУТИТЬ" и кнопка сброса "Начать заново"
+- Анимированное сообщение о результате
+
+---
+
+## Инструкция по запуску
+
+### Требования:
+- Установленный Flutter SDK (версия ^3.11.0)
+- Android Studio / VS Code с плагинами Flutter и Dart
+- Эмулятор Android/iOS, веб-браузер или физическое устройство
+
+### Подготовка ассетов:
+Перед запуском убедитесь, что в корне проекта создана папка `assets/images/` и в ней находятся три изображения:
+- `cherry.png` – вишня
+- `lemon.png` – лимон  
+- `seven.png` – семёрка
+
+*Примечание:* Изображения можно скачать с бесплатных стоков или использовать любые иконки размером 100x100 пикселей.
+
+### Шаги для запуска:
+
+1. **Перейти в директорию проекта:**
+   ```bash
+   cd slot_machine
+
+2. **Установить зависимости:**
+    ```bash
+    flutter pub get
+
+3. **Проверить конфигурацию:**
+    ```bash
+    flutter doctor
+
+4. **Запустить приложение:**
+    ```bash
+    flutter run
+
